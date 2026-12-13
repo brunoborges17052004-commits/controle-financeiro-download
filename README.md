@@ -94,13 +94,17 @@ Por ser um sistema financeiro, a proteção dos dados foi tratada como requisito
 
 ---
 
-## Android (versão de teste)
+## Android
 
-**[⬇️ Baixar o APK de teste](https://github.com/brunoborges17052004-commits/controle-financeiro-download/releases/tag/v1.0.0-android-teste)** (pré-lançamento)
+**[⬇️ Baixar o APK](https://github.com/brunoborges17052004-commits/controle-financeiro-download/releases/tag/v1.0.0-android)**
 
-O app Android abre o Controle Financeiro dentro de uma WebView nativa (Capacitor). Esta é uma **versão de teste**: ela se conecta a um servidor rodando na rede local do desenvolvedor, então só funciona quando esse servidor está ligado e o celular está no mesmo Wi-Fi. A versão pública depende de hospedar o app na internet.
+O app Android abre o Controle Financeiro, hospedado na Vercel, dentro de uma WebView nativa (Capacitor). Funciona em qualquer rede, com internet.
 
-SHA-256 do APK: `686c9975b3d926948ede0afc553f66b9e9638cd7b5c3920447b29ed1971412d4`
+1. Baixe o APK no celular.
+2. Ao instalar, permita "instalar apps desconhecidos" para o navegador ou gerenciador de arquivos usado.
+3. Abra **Controle Financeiro** e entre ou crie sua conta.
+
+O APK está assinado com a chave de depuração, não é uma versão de loja. SHA-256: `af2d312c80abb3d97ad0df6572a257a76a2ce73b97a65276b9d731739817c255`
 
 ---
 
