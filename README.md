@@ -104,7 +104,7 @@ O app Android abre o Controle Financeiro, hospedado na Vercel, dentro de uma Web
 2. Ao instalar, permita "instalar apps desconhecidos" para o navegador ou gerenciador de arquivos usado.
 3. Abra **Controle Financeiro** e entre ou crie sua conta.
 
-O APK está assinado com a chave de depuração, não é uma versão de loja. SHA-256: `af2d312c80abb3d97ad0df6572a257a76a2ce73b97a65276b9d731739817c255`
+O APK está assinado com a chave de depuração, não é uma versão de loja. SHA-256: `4df0f8bf1cb4077546a58262a9b8133138418a47ec6e1c49f1e976687931de92`
 
 ---
 
